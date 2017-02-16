@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shfbBuild product="Sandcastle Help File Builder and Tools" version="2017.1.28.0" projectFile="C:\Users\SASCHA\Desktop\iota.lib.charp\SandcastleHelpFileBuilder.shfbproj" started="16.02.2017 13:28:07">
+<buildStep step="Initializing">
+Finding tools...
+The Sandcastle tools are located in &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\&#39;
+Locating components in the following folder(s):
+    C:\Users\SASCHA\Desktop\iota.lib.charp
+    C:\ProgramData\EWSoftware\Sandcastle Help File Builder\Components and Plug-Ins\
+    C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\
+Using framework reflection data for &#39;.NET Framework 4.0&#39; located in &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Data\.NETFramework&#39;
+Using presentation style &#39;Markdown&#39; located in &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown&#39;
+-------------------------------
+Clearing any prior web/markdown output...
+</buildStep>
+<buildStep step="ValidatingDocumentationSources">
+Validating and copying documentation source information
+Source: C:\Users\SASCHA\Desktop\iota.lib.charp\IotaCSharpApi\bin\Release\IotaApi.dll
+    Found assembly &#39;C:\Users\SASCHA\Desktop\iota.lib.charp\IotaCSharpApi\bin\Release\IotaApi.dll&#39;
+Source: C:\Users\SASCHA\Desktop\iota.lib.charp\IotaCSharpApi\bin\Release\IotaApi.xml
+
+Copying XML comments files
+    C:\Users\SASCHA\Desktop\iota.lib.charp\IotaCSharpApi\bin\Release\IotaApi.xml -&gt; C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\IotaApi.xml
+</buildStep>
+<buildStep step="GenerateSharedContent">
+Generating shared content files (en-US, English (United States))...
+    Last step completed in 00:00:00.0250
+</buildStep>
+<buildStep step="GenerateApiFilter">
+Generating API filter for MRefBuilder...
+    Last step completed in 00:00:00.0060
+</buildStep>
+<buildStep step="GenerateReflectionInfo">
+Generating reflection information...
+[C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe - GenerateRefInfo.proj]
+Build started 16.02.2017 13:28:10.
+Project &quot;C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\GenerateRefInfo.proj&quot; on node 1 (default targets).
+Project file contains ToolsVersion=&quot;12.0&quot;. This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion=&quot;4.0&quot;. For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
+PrepareForBuild:
+  Creating directory &quot;obj\Debug\&quot;.
+GenerateRefInfo:
+  MRefBuilder (v2017.1.28.0)
+  Copyright &#184; 2006-2017, Microsoft Corporation, All Rights Reserved.
+  Portions Copyright &#184; 2006-2016, Eric Woodruff, All Rights Reserved.
+  No source code context base path specified.  Source context information is unavailable.
+  Loaded 1 assemblies for reflection and 1 dependency assemblies.
+  Wrote information on 5 namespaces, 63 types, and 309 members
+  Copying file from &quot;reflection.org&quot; to &quot;reflection.all&quot;.
+  XslTransform (v2017.1.28.0)
+  Copyright &#184; 2006-2017, Microsoft Corporation, All Rights Reserved.
+  Portions Copyright &#184; 2006-2016, Eric Woodruff, All Rights Reserved.
+  Applying XSL transformation &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\ProductionTransforms\MergeDuplicates.xsl&#39;.
+Done Building Project &quot;C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\GenerateRefInfo.proj&quot; (default targets).
+
+Build succeeded.
+
+Time Elapsed 00:00:02.22
+    Last step completed in 00:00:02.5867
+</buildStep>
+<buildStep step="TransformReflectionInfo">
+Transforming reflection output...
+[C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe - TransformManifest.proj]
+Build started 16.02.2017 13:28:13.
+Project &quot;C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\TransformManifest.proj&quot; on node 1 (default targets).
+Project file contains ToolsVersion=&quot;12.0&quot;. This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion=&quot;4.0&quot;. For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
+TransformManifest:
+  XslTransform (v2017.1.28.0)
+  Copyright &#184; 2006-2017, Microsoft Corporation, All Rights Reserved.
+  Portions Copyright &#184; 2006-2016, Eric Woodruff, All Rights Reserved.
+  Applying XSL transformation &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\\ProductionTransforms\ApplyVSDocModel.xsl&#39;.
+  Copying file from &quot;reflection.xml&quot; to &quot;reflection.ungrouped&quot;.
+  AddNamespaceGroups (v2017.1.28.0)
+  Copyright &#184; 2006-2017, Eric Woodruff, All Rights Reserved
+  Added 0 namespace group entries
+  Copying file from &quot;reflection.xml&quot; to &quot;reflection.nofilenames&quot;.
+  XslTransform (v2017.1.28.0)
+  Copyright &#184; 2006-2017, Microsoft Corporation, All Rights Reserved.
+  Portions Copyright &#184; 2006-2016, Eric Woodruff, All Rights Reserved.
+  Applying XSL transformation &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\ProductionTransforms\AddFilenames.xsl&#39;.
+    Unique name M_Iota_Lib_CSharp_Api_IotaApi__ctor_1 generated for M:Iota.Lib.CSharp.Api.IotaApi.#ctor(System.String,System.Int32,Iota.Lib.CSharp.Api.Utils.ICurl)
+    Unique name M_Iota_Lib_CSharp_Api_Exception_NotEnoughBalanceException__ctor_1 generated for M:Iota.Lib.CSharp.Api.Exception.NotEnoughBalanceException.#ctor(System.Int64)
+    Unique name M_Iota_Lib_CSharp_Api_Model_Bundle__ctor_1 generated for M:Iota.Lib.CSharp.Api.Model.Bundle.#ctor(System.Collections.Generic.List{Iota.Lib.CSharp.Api.Model.Transaction},System.Int32)
+    Unique name M_Iota_Lib_CSharp_Api_Model_Bundle_FinalizeBundle_1 generated for M:Iota.Lib.CSharp.Api.Model.Bundle.FinalizeBundle(Iota.Lib.CSharp.Api.Utils.ICurl)
+    Unique name M_Iota_Lib_CSharp_Api_Model_Transaction__ctor_1 generated for M:Iota.Lib.CSharp.Api.Model.Transaction.#ctor(System.String)
+    Unique name M_Iota_Lib_CSharp_Api_Model_Transaction__ctor_2 generated for M:Iota.Lib.CSharp.Api.Model.Transaction.#ctor(System.String,Iota.Lib.CSharp.Api.Utils.ICurl)
+    Unique name M_Iota_Lib_CSharp_Api_Model_Transaction__ctor_3 generated for M:Iota.Lib.CSharp.Api.Model.Transaction.#ctor(System.String,System.String,System.String,System.String)
+    Unique name M_Iota_Lib_CSharp_Api_Utils_Converter_CopyTrits_1 generated for M:Iota.Lib.CSharp.Api.Utils.Converter.CopyTrits(System.String,System.Int32[])
+    Unique name M_Iota_Lib_CSharp_Api_Utils_Converter_ToBytes_1 generated for M:Iota.Lib.CSharp.Api.Utils.Converter.ToBytes(System.Int32[],System.Int32,System.Int32)
+    Unique name M_Iota_Lib_CSharp_Api_Utils_Converter_ToTrits_1 generated for M:Iota.Lib.CSharp.Api.Utils.Converter.ToTrits(System.String,System.Int32)
+    Unique name M_Iota_Lib_CSharp_Api_Utils_Converter_ToTrytes_1 generated for M:Iota.Lib.CSharp.Api.Utils.Converter.ToTrytes(System.Int32[],System.Int32,System.Int32)
+    Unique name M_Iota_Lib_CSharp_Api_Utils_Curl_Absorb_1 generated for M:Iota.Lib.CSharp.Api.Utils.Curl.Absorb(System.Int32[],System.Int32,System.Int32)
+    Unique name M_Iota_Lib_CSharp_Api_Utils_Curl_Squeeze_1 generated for M:Iota.Lib.CSharp.Api.Utils.Curl.Squeeze(System.Int32[],System.Int32,System.Int32)
+    Unique name M_Iota_Lib_CSharp_Api_Utils_ICurl_Absorb_1 generated for M:Iota.Lib.CSharp.Api.Utils.ICurl.Absorb(System.Int32[],System.Int32,System.Int32)
+    Unique name M_Iota_Lib_CSharp_Api_Utils_ICurl_Squeeze_1 generated for M:Iota.Lib.CSharp.Api.Utils.ICurl.Squeeze(System.Int32[],System.Int32,System.Int32)
+    Unique name M_Iota_Lib_CSharp_Api_Utils_Signing__ctor_1 generated for M:Iota.Lib.CSharp.Api.Utils.Signing.#ctor(Iota.Lib.CSharp.Api.Utils.ICurl)
+  XslTransform (v2017.1.28.0)
+  Copyright &#184; 2006-2017, Microsoft Corporation, All Rights Reserved.
+  Portions Copyright &#184; 2006-2016, Eric Woodruff, All Rights Reserved.
+  Applying XSL transformation &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\ProductionTransforms\ReflectionToManifest.xsl&#39;.
+Done Building Project &quot;C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\TransformManifest.proj&quot; (default targets).
+
+Build succeeded.
+
+Time Elapsed 00:00:01.70
+    Last step completed in 00:00:02.0377
+</buildStep>
+<buildStep step="GenerateNamespaceSummaries">
+Generating namespace summary information...
+    Last step completed in 00:00:00.0450
+</buildStep>
+<buildStep step="CopyAdditionalContent">
+Copying additional content files...
+No additional content to copy
+    Last step completed in 00:00:00.0010
+</buildStep>
+<buildStep step="MergeTablesOfContents">
+Merging conceptual and additional tables of contents...
+    Last step completed in 00:00:00.0000
+</buildStep>
+<buildStep step="GenerateIntermediateTableOfContents">
+Generating intermediate table of contents file...
+[C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe - GenerateIntermediateTOC.proj]
+Build started 16.02.2017 13:28:15.
+Project &quot;C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\GenerateIntermediateTOC.proj&quot; on node 1 (default targets).
+Project file contains ToolsVersion=&quot;12.0&quot;. This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion=&quot;4.0&quot;. For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
+GenerateIntermediateTOC:
+  XslTransform (v2017.1.28.0)
+  Copyright &#184; 2006-2017, Microsoft Corporation, All Rights Reserved.
+  Portions Copyright &#184; 2006-2016, Eric Woodruff, All Rights Reserved.
+  Applying XSL transformation &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\\ProductionTransforms\CreateVSToc.xsl&#39;.
+Done Building Project &quot;C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\GenerateIntermediateTOC.proj&quot; (default targets).
+
+Build succeeded.
+
+Time Elapsed 00:00:00.43
+Generating conceptual content intermediate TOC file...
+    Last step completed in 00:00:00.6971
+</buildStep>
+<buildStep step="CreateBuildAssemblerConfigs">
+Creating Sandcastle configuration files...
+    sandcastle.config
+    Last step completed in 00:00:00.4147
+</buildStep>
+<buildStep step="MergeCustomConfigs">
+Merging custom build component configurations
+C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\sandcastle.config
+  Updating reference topic configurations.
+  No conceptual content.  Removing conceptual content components.
+    Last step completed in 00:00:00.0300
+</buildStep>
+<buildStep step="BuildTopics">
+Building help topics...
+[C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe - BuildTopics.proj]
+Build started 16.02.2017 13:28:16.
+Project &quot;C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\BuildTopics.proj&quot; on node 1 (default targets).
+Project file contains ToolsVersion=&quot;12.0&quot;. This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion=&quot;4.0&quot;. For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
+BuildTopics:
+  BuildAssembler (v2017.1.28.0)
+  Copyright &#184; 2006-2017, Microsoft Corporation, All Rights Reserved.
+  Portions Copyright &#184; 2006-2016, Eric Woodruff, All Rights Reserved.
+  Loading configuration...
+  Processing topics...
+BuildAssembler : warning : SharedContentComponent: [T:Iota.Lib.CSharp.Api.Core.IotaRequest] Missing shared content item. Tag: &#39;include&#39;; Id:&#39;text_moreInheritance&#39;. [C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : SharedContentComponent: [T:Iota.Lib.CSharp.Api.Core.IotaResponse] Missing shared content item. Tag: &#39;include&#39;; Id:&#39;text_moreInheritance&#39;. [C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Signing.#ctor(Iota.Lib.CSharp.Api.Utils.ICurl)] Missing &lt;param name=&quot;curl&quot;/&gt; documentation [C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Signing.Address(System.Int32[])] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Signing.Address(System.Int32[])] Missing &lt;param name=&quot;digests&quot;/&gt; documentation [C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Signing.Digest(System.Int32[],System.Int32[])] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Signing.Digest(System.Int32[],System.Int32[])] Missing &lt;param name=&quot;normalizedBundleFragment&quot;/&gt; documentation [C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Signing.Digest(System.Int32[],System.Int32[])] Missing &lt;param name=&quot;signatureFragment&quot;/&gt; documentation [C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Signing.Digests(System.Int32[])] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Signing.Digests(System.Int32[])] Missing &lt;param name=&quot;key&quot;/&gt; documentation [C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Signing.Key(System.Int32[],System.Int32,System.Int32)] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Signing.Key(System.Int32[],System.Int32,System.Int32)] Missing &lt;param name=&quot;seed&quot;/&gt; documentation [C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Signing.Key(System.Int32[],System.Int32,System.Int32)] Missing &lt;param name=&quot;index&quot;/&gt; documentation [C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Signing.Key(System.Int32[],System.Int32,System.Int32)] Missing &lt;param name=&quot;length&quot;/&gt; documentation [C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Signing.SignatureFragment(System.Int32[],System.Int32[])] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Signing.SignatureFragment(System.Int32[],System.Int32[])] Missing &lt;param name=&quot;normalizedBundleFragment&quot;/&gt; documentation [C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Signing.SignatureFragment(System.Int32[],System.Int32[])] Missing &lt;param name=&quot;keyFragment&quot;/&gt; documentation [C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Signing.ValidateSignatures(System.String,System.String[],System.String)] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Signing.ValidateSignatures(System.String,System.String[],System.String)] Missing &lt;param name=&quot;expectedAddress&quot;/&gt; documentation [C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Signing.ValidateSignatures(System.String,System.String[],System.String)] Missing &lt;param name=&quot;signatureFragments&quot;/&gt; documentation [C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Signing.ValidateSignatures(System.String,System.String[],System.String)] Missing &lt;param name=&quot;bundleHash&quot;/&gt; documentation [C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\BuildTopics.proj]
+  Processed 451 topic(s)
+  21 warning(s)
+  CopyFromIndexComponent: &quot;reflection&quot; in-memory cache entries used: 3 of 15.
+  CopyFromIndexComponent: &quot;comments&quot; in-memory cache entries used: 1 of 30.
+  SaveComponent: Waiting for the document writer task to finish (99 Markdown API file(s) remaining)...
+Done Building Project &quot;C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\BuildTopics.proj&quot; (default targets).
+
+Build succeeded.
+
+Time Elapsed 00:00:25.61
+    Last step completed in 00:00:26.0303
+</buildStep>
+<buildStep step="CombiningIntermediateTocFiles">
+Combining conceptual and API intermediate TOC files...
+    Last step completed in 00:00:00.0160
+</buildStep>
+<buildStep step="CopyStandardHelpContent">
+Copying standard help content...
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\AlertCaution.png -&gt; C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\Output\Markdown\media\AlertCaution.png
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\AlertNote.png -&gt; C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\Output\Markdown\media\AlertNote.png
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\AlertSecurity.png -&gt; C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\Output\Markdown\media\AlertSecurity.png
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\CFW.gif -&gt; C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\Output\Markdown\media\CFW.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\CodeExample.png -&gt; C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\Output\Markdown\media\CodeExample.png
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privclass.gif -&gt; C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\Output\Markdown\media\privclass.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privdelegate.gif -&gt; C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\Output\Markdown\media\privdelegate.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privenumeration.gif -&gt; C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\Output\Markdown\media\privenumeration.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privevent.gif -&gt; C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\Output\Markdown\media\privevent.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privextension.gif -&gt; C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\Output\Markdown\media\privextension.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privfield.gif -&gt; C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\Output\Markdown\media\privfield.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privinterface.gif -&gt; C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\Output\Markdown\media\privinterface.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privmethod.gif -&gt; C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\Output\Markdown\media\privmethod.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privproperty.gif -&gt; C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\Output\Markdown\media\privproperty.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privstructure.gif -&gt; C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\Output\Markdown\media\privstructure.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protclass.gif -&gt; C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\Output\Markdown\media\protclass.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protdelegate.gif -&gt; C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\Output\Markdown\media\protdelegate.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protenumeration.gif -&gt; C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\Output\Markdown\media\protenumeration.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protevent.gif -&gt; C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\Output\Markdown\media\protevent.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protextension.gif -&gt; C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\Output\Markdown\media\protextension.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protfield.gif -&gt; C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\Output\Markdown\media\protfield.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protinterface.gif -&gt; C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\Output\Markdown\media\protinterface.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protmethod.gif -&gt; C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\Output\Markdown\media\protmethod.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protoperator.gif -&gt; C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\Output\Markdown\media\protoperator.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protproperty.gif -&gt; C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\Output\Markdown\media\protproperty.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protstructure.gif -&gt; C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\Output\Markdown\media\protstructure.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubclass.gif -&gt; C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\Output\Markdown\media\pubclass.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubdelegate.gif -&gt; C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\Output\Markdown\media\pubdelegate.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubenumeration.gif -&gt; C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\Output\Markdown\media\pubenumeration.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubevent.gif -&gt; C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\Output\Markdown\media\pubevent.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubextension.gif -&gt; C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\Output\Markdown\media\pubextension.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubfield.gif -&gt; C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\Output\Markdown\media\pubfield.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubinterface.gif -&gt; C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\Output\Markdown\media\pubinterface.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubmethod.gif -&gt; C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\Output\Markdown\media\pubmethod.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\puboperator.gif -&gt; C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\Output\Markdown\media\puboperator.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubproperty.gif -&gt; C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\Output\Markdown\media\pubproperty.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubstructure.gif -&gt; C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\Output\Markdown\media\pubstructure.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\slMobile.gif -&gt; C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\Output\Markdown\media\slMobile.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\static.gif -&gt; C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\Output\Markdown\media\static.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\xna.gif -&gt; C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\Output\Markdown\media\xna.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\MarkdownContent\_Footer.md -&gt; C:\Users\SASCHA\Desktop\iota.lib.charp\Help\Working\Output\Markdown\_Footer.md
+    Last step completed in 00:00:00.2331
+</buildStep>
+<buildStep step="GenerateHelpFormatTableOfContents">
+Executing informational Generate Table of Contents build step for plug-ins (not used for Markdown)
+    Last step completed in 00:00:00.0000
+</buildStep>
+<buildStep step="GenerateHelpProject">
+Executing informational Generate Help Project build step for plug-ins (not used for Markdown)
+    Last step completed in 00:00:00.0000
+</buildStep>
+<buildStep step="CompilingHelpFile">
+Generating markdown content...
+[C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe - GenerateMarkdownContent.proj]
+Project file contains ToolsVersion=&quot;12.0&quot;. This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion=&quot;4.0&quot;. For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
+  Finished generating 451 topics
+  Copying content to output folder...
+  Finished copying 494 files
+    Last step completed in 00:00:07.7775
+</buildStep>
+<buildStep step="CleanIntermediates">
+Removing intermediate files...
+    Last step completed in 00:00:00.4323
+</buildStep>
+<buildStep step="Completed">
+
+Build completed successfully at 16.02.2017 13:28:50.  Total time: 00:00:42.9050
+
+</buildStep>
+</shfbBuild>
